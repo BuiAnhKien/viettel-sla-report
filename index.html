@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Báo cáo SLA Viettel - Nokia Q3</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --viettel-red: #ee0033; }
+        .bg-viettel { background-color: var(--viettel-red); }
+        .text-viettel { color: var(--viettel-red); }
+        .border-viettel { border-color: var(--viettel-red); }
+    </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-900">
+
+    <!-- 1. Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-viettel rounded-full flex items-center justify-center text-white font-bold">V</div>
+                <span class="text-xl font-bold tracking-tight">VIETTEL <span class="text-gray-500 font-light">NETWORK</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#hero" class="hover:text-viettel transition">Trang chủ</a>
+                <a href="#stats" class="hover:text-viettel transition">Chỉ số</a>
+                <a href="#services" class="hover:text-viettel transition">Dịch vụ</a>
+                <a href="#extra" class="hover:text-viettel transition">Hỗ trợ đặc biệt</a>
+            </div>
+            <a href="#cta" class="bg-viettel text-white px-5 py-2 rounded-full font-semibold hover:bg-red-700 transition">Tải Báo Cáo</a>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Section -->
+    <section id="hero" class="relative bg-white py-20 overflow-hidden">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0 z-10">
+                <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">
+                    Đảm Bảo Chất Lượng <br><span class="text-viettel">Mạng Lưới Toàn Cầu</span>
+                </h1>
+                <p class="text-lg text-gray-600 mb-8">
+                    Báo cáo kết quả thực hiện hợp đồng SLA với đối tác Nokia Quý 3 (01/11/2025 – 31/01/2026). Cam kết vận hành xuất sắc và ổn định tuyệt đối.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#stats" class="bg-viettel text-white px-8 py-3 rounded-lg font-bold shadow-lg hover:bg-red-700 transition">Xem Chỉ Số SLA</a>
+                    <a href="#" class="border-2 border-gray-300 px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">Tìm Hiểu Thêm</a>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative">
+                <div class="w-full h-64 md:h-96 bg-gray-200 rounded-2xl flex items-center justify-center shadow-2xl overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Viễn thông" class="object-cover w-full h-full opacity-80">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Social Proof / Value Proposition (Stats) -->
+    <section id="stats" class="py-16 bg-viettel text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12">Chỉ Số Hiệu Suất Ấn Tượng</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 border border-white/20 rounded-xl bg-white/10 backdrop-blur-sm">
+                    <div class="text-5xl font-black mb-2">100%</div>
+                    <p class="text-xl">CSR Đúng Hạn</p>
+                    <p class="text-sm opacity-80 mt-2">62 yêu cầu hỗ trợ được xử lý triệt để [1].</p>
+                </div>
+                <div class="p-8 border border-white/20 rounded-xl bg-white/10 backdrop-blur-sm">
+                    <div class="text-5xl font-black mb-2">96.36%</div>
+                    <p class="text-xl">Bảo Hành Phần Cứng</p>
+                    <p class="text-sm opacity-80 mt-2">Duy trì tỷ lệ bàn giao thiết bị đúng cam kết [2].</p>
+                </div>
+                <div class="p-8 border border-white/20 rounded-xl bg-white/10 backdrop-blur-sm">
+                    <div class="text-5xl font-black mb-2">-25%</div>
+                    <p class="text-xl">Giảm Lỗi NSS</p>
+                    <p class="text-sm opacity-80 mt-2">Sự ổn định hệ thống tăng đáng kể so với Q2 [3].</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. How It Works (Services) -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Dịch Vụ Theo Hợp Đồng SLA</h2>
+                <div class="w-20 h-1 bg-viettel mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <div class="p-6 bg-gray-50 rounded-xl hover:shadow-xl transition border-b-4 border-viettel">
+                    <i class="fas fa-tools text-3xl text-viettel mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Xử Lý Lỗi (CSR)</h3>
+                    <p class="text-gray-600">Đóng 57 CSR trong quý, tập trung thay đổi tham số và tính năng (78.95%) [4].</p>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-xl hover:shadow-xl transition border-b-4 border-viettel">
+                    <i class="fas fa-microchip text-3xl text-viettel mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Sửa Chữa Phần Cứng</h3>
+                    <p class="text-gray-600">Tập trung mảng Core (60.87% SPMS) và IP&Optics (45.45% R&R) [5].</p>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-xl hover:shadow-xl transition border-b-4 border-viettel">
+                    <i class="fas fa-university text-3xl text-viettel mb-4"></i>
+                    <h3 class="text-xl font-bold mb-2">Hội Thảo Kỹ Thuật</h3>
+                    <p class="text-gray-600">Đào tạo về Hiệu suất phổ tần và Mạng tự trị (Autonomous Networks) [6].</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Extra Value (Special Support) -->
+    <section id="extra" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="bg-white p-10 rounded-3xl shadow-lg flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <h2 class="text-3xl font-bold mb-6">Hỗ Trợ Đặc Biệt Ngoài SLA</h2>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Khôi phục dịch vụ khẩn cấp lỗi Router 7750 [7].</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Nâng cấp 4/5 node MSC và 6/7 hệ thống Megaplexer 4G [7].</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-3"></i>
+                            <span>Hỗ trợ thiết bị End-of-Life (BSC3i) [7].</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                    <div class="bg-viettel/5 p-6 rounded-2xl text-center">
+                        <div class="text-2xl font-bold text-viettel">0</div>
+                        <p class="text-sm">CSR Quá Hạn [1]</p>
+                    </div>
+                    <div class="bg-viettel/5 p-6 rounded-2xl text-center">
+                        <div class="text-2xl font-bold text-viettel">62</div>
+                        <p class="text-sm">Thiết Bị Bảo Hành [2]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer & CTA -->
+    <footer id="cta" class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6">Sẵn sàng tối ưu mạng lưới?</h2>
+            <p class="text-gray-400 mb-10 max-w-2xl mx-auto">Tải về bản báo cáo đầy đủ để nắm bắt chi tiết các thông số kỹ thuật và lộ trình nâng cấp hệ thống giai đoạn 2025-2027.</p>
+            <button class="bg-viettel text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-red-700 transition shadow-2xl">TRÂN TRỌNG CẢM ƠN!</button>
+            
+            <div class="mt-20 pt-8 border-t border-gray-800 flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-4 md:mb-0 italic text-gray-500">
+                    Trung tâm Vận hành Khai thác Toàn cầu - Viettel Network [8, 9]
+                </div>
+                <div class="flex space-x-6 text-xl">
+                    <a href="#" class="hover:text-viettel transition"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="hover:text-viettel transition"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="hover:text-viettel transition"><i class="fas fa-globe"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
